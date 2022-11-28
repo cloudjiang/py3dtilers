@@ -76,7 +76,6 @@ target/
 celerybeat-schedule
 
 # dotenv
-.env
 
 # virtualenv
 venv/
@@ -92,7 +91,6 @@ ENV/
 .idea/
 
 # Visual Studio Code settings
-.vscode/
 
 # 3DTiles
 junk/
@@ -124,3 +122,5 @@ tests/tileset_reader_test_data/generated_tilesets
 tests/tileset_reader_test_data/generated_objs
 tests/ifc_tiler_test_data/generated_tilesets
 
+config.bat
+node_modules
